@@ -1,0 +1,16 @@
+.DS_Store
+.build/
+build/
+Alice.app/
+.recovery/
+library-read-*/
+generated_images/
+AliceProfile.local.txt
+.env
+.env.*
+*.wav
+*.mp3
+*.onnx
+*.bin
+*.zip
+Memory.json
